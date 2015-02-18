@@ -15,7 +15,7 @@ Sunday (2/22) at Midnight
 
 Workflow will be done in the following manner:
 
-1. Fork Mike's LibrarySpace master branch.
+1. Watch and Fork Mike's LibrarySpace master branch.
 2. Clone your fork to your desktop.
 3. Work on your assigned task.
 4. When you're finished, commit and push to your Github fork (DO NOT COMMIT/PUSH TO MIKE'S LIBRARYSPACE BRANCH).
