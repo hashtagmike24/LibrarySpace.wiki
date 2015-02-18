@@ -1,3 +1,7 @@
+Should you need to contact anyone, here's a directory for all team members.
+
+---
+
 * Mike's Email: garam301@coyote.csusb.edu
 * Mike's GitHub: https://github.com/hashtagmike24
 * Mike's Phone: (951) 378-1327
