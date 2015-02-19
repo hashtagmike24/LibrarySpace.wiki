@@ -15,7 +15,7 @@ Should you need to contact anyone, here's a directory for all team members.
 ---
 
 * Gabriel's Email: gabriel.huerta1991@gmail.com
-* Gabriel's GitHub: Soon™
+* Gabriel's GitHub: https://github.com/gabriel-huerta
 
 ---
 
