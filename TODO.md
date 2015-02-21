@@ -13,6 +13,7 @@ TODO:
 * **[Greg]** Get BookingActivity's layout working properly
 * **[Mark]** Create the email popup that shows when you click submitButton in BookingActivity and takes you back to the MainActivity (see UML: displayConfirmationDialog())
 * Create checks that catch invalid data entry (i.e. reserving too many hours, missing name or email, etc.)
+* Add Deanna's logo to the app's icon.
 * Test thoroughly on multiple emulators and any real devices (if you have any)
 
 COMPLETED (arranged by order of completion)
