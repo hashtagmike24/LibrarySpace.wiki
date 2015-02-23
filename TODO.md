@@ -6,7 +6,6 @@
 
 TODO:
 * **[Thao + Mike]** Get all three calendar screens working properly (i.e. be able to select a day, room, and hour)
-* **[Greg]** Get BookingActivity's layout working properly
 * Create checks that catch invalid data entry (i.e. reserving too many hours, missing name or email, etc.)
 * Add Deanna's logo to the app's icon.
 * Test thoroughly on multiple emulators and any real devices (if you have any)
@@ -17,3 +16,4 @@ COMPLETED (arranged by order of completion)
 * **[Mark]** Create the email popup that shows when you click submitButton in BookingActivity and takes you back to the MainActivity (see UML: displayConfirmationDialog())
 * **[Mark]** Pass data between the Activities to allow room, hour, and date information to be available in ConditionsActivity and BookingActivity **[DEPENDENCY: Requires Gabriel's part to be done]**
 * **[Greg]** Make ConditionsActivity's bodyText change depending on which Activity came before it (see UML) **[DEPENDENCY: Requires Mark's part to be done]**
+* **[Greg]** Get BookingActivity's layout working properly
