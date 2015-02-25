@@ -1,7 +1,6 @@
 ### TODO
 
 TODO:
-* Create checks that catch invalid data entry (i.e. reserving too many hours, missing name or email, etc.)
 * Test thoroughly on multiple emulators and any real devices (if you have any)
 
 COMPLETED (arranged by order of completion)
@@ -13,3 +12,4 @@ COMPLETED (arranged by order of completion)
 * **[Greg]** Get BookingActivity's layout working properly
 * Add Deanna's logo to the app's icon.
 * **[Thao + Mike]** Get all three calendar screens working properly (i.e. be able to select a day, room, and hour)
+* Create checks that catch invalid data entry (i.e. reserving too many hours, missing name or email, etc.)
