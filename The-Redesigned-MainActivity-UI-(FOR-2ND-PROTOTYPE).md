@@ -1,0 +1,9 @@
+- Redesign MainActivity to a new display (see email details)
+	- [logo + title text][center]
+	- [TextView][Center] "Select a room type to reserve"
+	- [Button] "Group Study Room" --> GroupActivity
+	- [Button] "Individual Study Carrel" --> IndividualActivity
+	- [Button] "Multimedia Collaboation Room" --> MultimediaActivity
+	- [ImageButton][BottomRightish]["question_mark.png"] --> Dialog to show Help
+	- [ImageButton][BottomLeftish]["map.png"] --> Open link to PDF Map
+	- [ImageButton][BottomCenter]["csusb_logo.png"] --> Open link to CSUSB Website
