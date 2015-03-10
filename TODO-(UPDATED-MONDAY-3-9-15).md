@@ -3,7 +3,7 @@
 TODO:
 * **[Greg]** Get font in app and apply to all text
 * **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
-* **[Thao + Samuel]** Redesign MainActivity to a new display (see email details)
+* **[Thao]** Redesign MainActivity to a new display (see wiki page)
 
 FUTURE TODO (weds 3/11/15):
 * Lock CalendarView and only allow [today --> one week] time frame to be selected
