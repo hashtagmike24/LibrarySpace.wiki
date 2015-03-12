@@ -5,6 +5,7 @@
 * **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
 * **[Thao]** Redesign MainActivity to a new display (see wiki page 'The Redesigned MainActivity UI')
 * **[Mark]** Add "red text details" to Booking Details (the 15 min message)
+* **[Mark]** Change Group Study Space to Group Study Room.
 
 **FUTURE TODO (WEDS 3/11/15):**
 * Lock CalendarView and only allow [today --> one week] time frame to be selected
