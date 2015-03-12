@@ -6,9 +6,9 @@
 * **[Thao]** Redesign MainActivity to a new display (see wiki page 'The Redesigned MainActivity UI')
 * **[Mark]** Add "red text details" to Booking Details (the 15 min message)
 * **[Mark]** Change Group Study Space to Group Study Room.
+* **[Samuel]** Lock CalendarView and only allow [today --> one week] time frame to be selected
 
 **FUTURE TODO (WEDS 3/11/15):**
-* Lock CalendarView and only allow [today --> one week] time frame to be selected
 * Update CalendarView and block out days (within the week) that aren't available
 * Update hours to only show available hours
 * Make BookingActivity actually reserve rooms
