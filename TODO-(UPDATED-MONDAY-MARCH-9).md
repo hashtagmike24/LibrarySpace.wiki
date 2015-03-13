@@ -1,11 +1,9 @@
 ### TODO
 
 **TODO:**
-* **[Greg]** Get font in app and apply to all text
 * **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
 * **[Thao]** Redesign MainActivity to a new display (see wiki page 'The Redesigned MainActivity UI')
 * **[Mark]** Add "red text details" to Booking Details (the 15 min message)
-* **[Mark]** Change Group Study Space to Group Study Room.
 * **[Samuel]** Lock CalendarView and only allow [today --> one week] time frame to be selected
 
 **FUTURE TODO (WEDS 3/11/15):**
@@ -19,6 +17,8 @@
 * Handle exception if the User cannot connect
 
 **COMPLETED (arranged by order of completion)**
+* **[Greg]** Get font in app and apply to all text
+* **[Thao]** Redesign MainActivity to a new display (see wiki page 'The Redesigned MainActivity UI')
 * **[Samuel]** Get rid of the top title bar that appears on every screen by using XML and/or style themes (it ruins our layout on emulators and actual devices)
 * **[Gabriel]** Create links between all buttons and activities using Intents (use Java and Android API)
 * **[Mark]** Create the email popup that shows when you click submitButton in BookingActivity and takes you back to the MainActivity (see UML: displayConfirmationDialog())
