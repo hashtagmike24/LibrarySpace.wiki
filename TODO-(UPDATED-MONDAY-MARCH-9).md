@@ -3,8 +3,6 @@
 **TODO:**
 * **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
 * **[Samuel]** Lock CalendarView and only allow [today --> one week] time frame to be selected
-
-**FUTURE TODO (WEDS 3/11/15):**
 * Update CalendarView and block out days (within the week) that aren't available
 * Update hours to only show available hours
 * Make BookingActivity actually reserve rooms
