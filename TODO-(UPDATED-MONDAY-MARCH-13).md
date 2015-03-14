@@ -1,7 +1,6 @@
 ### TODO
 
 **TODO:**
-* **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
 * **[Samuel]** Lock CalendarView and only allow [today --> one week] time frame to be selected
 * Update CalendarView and block out days (within the week) that aren't available
 * Update hours to only show available hours
@@ -13,6 +12,7 @@
 * Handle exception if the User cannot connect
 
 **COMPLETED (arranged by order of completion)**
+* **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
 * **[Greg]** Get font in app and apply to all text
 * **[Thao]** Redesign MainActivity to a new display (see wiki page 'The Redesigned MainActivity UI')
 * **[Samuel]** Get rid of the top title bar that appears on every screen by using XML and/or style themes (it ruins our layout on emulators and actual devices)
