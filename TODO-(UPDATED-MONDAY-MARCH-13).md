@@ -2,14 +2,16 @@
 
 **TODO:**
 * **[Samuel]** Lock CalendarView and only allow [today --> one week] time frame to be selected
+* Get data from CSUSB servers
 * Update CalendarView and block out days (within the week) that aren't available
 * Update hours to only show available hours
-* Make BookingActivity actually reserve rooms
+* Make BookingActivity actually reserve rooms (post data to CSUSB servers)
 
 **FUTURE CHECKS AND POSSIBLE ERRORS:**
 * By the time the User successfully inputs data for BookingActivity, it is possible that their time slot can be stolen by someone else. Perform a check before submission and inform the user if their time slot got stolen. If it got stolen, inform the User and take them back to the calendar screen they came from (Group, Individual, or Multimedia).
 * Handle exception if the CSUSB servers are down
 * Handle exception if the User cannot connect
+* Handle exception if user has reserved more than 4 hours within one week
 
 **COMPLETED (arranged by order of completion)**
 * **[Gabriel]** Add Splash Screen (just the logo and app name) before MainActivity
